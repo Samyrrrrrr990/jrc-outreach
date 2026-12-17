@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:10:13.349Z",
+  "generatedAt": "2026-12-17T18:58:56.261Z",
   "windowDays": 30,
   "totals": {
     "contacts": 143,
@@ -44,16 +44,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-17",
-      "sent": {
-        "profs": 0,
-        "sponsors": 0,
-        "students": 0
-      },
-      "replied": 0,
-      "bounced": 0
-    },
     {
       "date": "2026-11-18",
       "sent": {
@@ -336,6 +326,16 @@
     },
     {
       "date": "2026-12-16",
+      "sent": {
+        "profs": 0,
+        "sponsors": 0,
+        "students": 0
+      },
+      "replied": 0,
+      "bounced": 0
+    },
+    {
+      "date": "2026-12-17",
       "sent": {
         "profs": 0,
         "sponsors": 0,
